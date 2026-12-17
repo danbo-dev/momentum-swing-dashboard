@@ -7,81 +7,81 @@
     "n_buckets": 5
   },
   "provider": "polygon",
-  "n_observations": 353160,
+  "n_observations": 353177,
   "quantiles": [
     {
       "quantile": 1,
-      "avg_fwd_ret_pct": -3.718,
-      "win_rate_pct": 38.4,
-      "n": 70649
+      "avg_fwd_ret_pct": -3.9,
+      "win_rate_pct": 38.1,
+      "n": 70654
     },
     {
       "quantile": 2,
-      "avg_fwd_ret_pct": -0.848,
-      "win_rate_pct": 42.3,
-      "n": 70623
+      "avg_fwd_ret_pct": -0.953,
+      "win_rate_pct": 41.9,
+      "n": 70627
     },
     {
       "quantile": 3,
-      "avg_fwd_ret_pct": -0.479,
-      "win_rate_pct": 45.0,
+      "avg_fwd_ret_pct": -0.535,
+      "win_rate_pct": 44.8,
       "n": 70623
     },
     {
       "quantile": 4,
-      "avg_fwd_ret_pct": 0.107,
-      "win_rate_pct": 48.7,
-      "n": 70623
+      "avg_fwd_ret_pct": -0.143,
+      "win_rate_pct": 48.4,
+      "n": 70627
     },
     {
       "quantile": 5,
-      "avg_fwd_ret_pct": 0.013,
-      "win_rate_pct": 47.2,
-      "n": 70642
+      "avg_fwd_ret_pct": -0.322,
+      "win_rate_pct": 46.4,
+      "n": 70646
     }
   ],
-  "long_short_spread_pct": 3.731,
-  "mean_rank_ic": 0.1013,
+  "long_short_spread_pct": 3.578,
+  "mean_rank_ic": 0.0978,
   "top_quantile_equity_curve": [
     {
-      "date": "2025-11-18",
-      "equity": 1.0348
+      "date": "2025-11-19",
+      "equity": 1.0502
     },
     {
-      "date": "2025-12-24",
-      "equity": 1.1049
-    },
-    {
-      "date": "2026-02-02",
+      "date": "2025-12-26",
       "equity": 1.1211
     },
     {
-      "date": "2026-03-10",
-      "equity": 1.1417
+      "date": "2026-02-03",
+      "equity": 1.1025
     },
     {
-      "date": "2026-04-15",
-      "equity": 1.211
+      "date": "2026-03-11",
+      "equity": 1.1143
     },
     {
-      "date": "2026-05-20",
-      "equity": 1.2781
+      "date": "2026-04-16",
+      "equity": 1.1512
     },
     {
-      "date": "2026-06-26",
-      "equity": 1.1982
+      "date": "2026-05-21",
+      "equity": 1.1761
     },
     {
-      "date": "2026-08-03",
-      "equity": 1.183
+      "date": "2026-06-29",
+      "equity": 1.0609
     },
     {
-      "date": "2026-09-08",
-      "equity": 1.1454
+      "date": "2026-08-04",
+      "equity": 1.0406
     },
     {
-      "date": "2026-10-13",
-      "equity": 1.0967
+      "date": "2026-09-09",
+      "equity": 1.0135
+    },
+    {
+      "date": "2026-10-14",
+      "equity": 0.9924
     }
   ],
   "verdict": "positive_edge"
