@@ -7,45 +7,45 @@
     "n_buckets": 5
   },
   "provider": "polygon",
-  "n_observations": 352116,
+  "n_observations": 351903,
   "quantiles": [
     {
       "quantile": 1,
-      "avg_fwd_ret_pct": -4.052,
+      "avg_fwd_ret_pct": -4.039,
       "win_rate_pct": 38.0,
-      "n": 70441
+      "n": 70400
     },
     {
       "quantile": 2,
-      "avg_fwd_ret_pct": -1.099,
+      "avg_fwd_ret_pct": -1.091,
       "win_rate_pct": 42.1,
-      "n": 70412
+      "n": 70368
     },
     {
       "quantile": 3,
-      "avg_fwd_ret_pct": -0.679,
+      "avg_fwd_ret_pct": -0.681,
       "win_rate_pct": 44.5,
-      "n": 70416
+      "n": 70377
     },
     {
       "quantile": 4,
-      "avg_fwd_ret_pct": -0.213,
+      "avg_fwd_ret_pct": -0.212,
       "win_rate_pct": 47.7,
-      "n": 70412
+      "n": 70368
     },
     {
       "quantile": 5,
-      "avg_fwd_ret_pct": -0.595,
+      "avg_fwd_ret_pct": -0.593,
       "win_rate_pct": 45.7,
-      "n": 70435
+      "n": 70390
     }
   ],
-  "long_short_spread_pct": 3.457,
-  "mean_rank_ic": 0.0943,
+  "long_short_spread_pct": 3.446,
+  "mean_rank_ic": 0.0942,
   "top_quantile_equity_curve": [
     {
       "date": "2025-11-28",
-      "equity": 1.0009
+      "equity": 1.001
     },
     {
       "date": "2026-01-06",
@@ -53,7 +53,7 @@
     },
     {
       "date": "2026-02-11",
-      "equity": 0.9485
+      "equity": 0.9486
     },
     {
       "date": "2026-03-19",
@@ -65,23 +65,23 @@
     },
     {
       "date": "2026-06-01",
-      "equity": 1.0609
+      "equity": 1.0608
     },
     {
       "date": "2026-07-08",
-      "equity": 1.0558
+      "equity": 1.0557
     },
     {
       "date": "2026-08-12",
-      "equity": 1.0205
+      "equity": 1.0204
     },
     {
       "date": "2026-09-17",
-      "equity": 0.9621
+      "equity": 0.9619
     },
     {
       "date": "2026-10-22",
-      "equity": 0.8786
+      "equity": 0.8784
     }
   ],
   "verdict": "positive_edge"

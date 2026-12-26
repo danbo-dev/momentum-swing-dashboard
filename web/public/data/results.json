@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T01:52:37.239322+00:00",
+  "generated_at": "2026-12-26T01:44:13.576759+00:00",
   "as_of": {
     "session": "2026-12-24",
-    "names_on_session": 425,
-    "names_quoted": 425,
+    "names_on_session": 426,
+    "names_quoted": 426,
     "pct_on_session": 100.0,
     "current": true
   },
   "timings_sec": {
-    "universe": 1.4,
-    "grouped_bars": 25.4,
-    "screen": 0.8,
-    "history": 47.3,
+    "universe": 3.4,
+    "grouped_bars": 49.0,
+    "screen": 0.6,
+    "history": 97.5,
     "earnings": 534.7,
-    "fundamentals+features": 1461.9
+    "fundamentals+features": 1464.1
   },
   "providers": {
     "price": "polygon",
@@ -39,37 +39,37 @@
     "label": "Risk-On"
   },
   "breadth": {
-    "n": 425,
-    "pct_above_slow_ma": 88.2,
+    "n": 426,
+    "pct_above_slow_ma": 88.3,
     "pct_uptrend": 79.3,
-    "pct_advancing": 77.6,
+    "pct_advancing": 77.5,
     "avg_rsi": 58.2
   },
   "universe": {
     "considered": 502,
     "passed_liquidity": 490,
-    "passed_quality": 425,
+    "passed_quality": 426,
     "dropped": {
       "illiquid": 0,
       "price_below_min": 0,
       "insufficient_history": 12,
       "no_data": 0
     },
-    "quality_dropped": 65,
+    "quality_dropped": 64,
     "funnel": {
-      "base": 8525,
+      "base": 8523,
       "grouped_names": 13877,
-      "screened": 1739,
+      "screened": 1738,
       "bucket": 502,
-      "momentum_pct_floor": 2.99,
+      "momentum_pct_floor": 2.97,
       "capped_by_max_bucket": false,
       "reversal_candidates": 249,
       "reversal_added": 60
     }
   },
   "buckets": {
-    "strong_buy": 47,
-    "watch": 184
+    "strong_buy": 46,
+    "watch": 186
   },
   "opportunities": [
     {
@@ -861,7 +861,7 @@
         "catalyst": 12.1,
         "trigger": 40.0
       },
-      "momentum_percentile": 84.9,
+      "momentum_percentile": 85.0,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -1282,7 +1282,7 @@
       "catalyst_score": 0.804625,
       "catalyst_detail": {
         "earnings_date": "2027-03-22",
-        "days_to_earnings": 87,
+        "days_to_earnings": 86,
         "earnings_soon": false,
         "last_surprise_pct": 0.1983,
         "rec_trend": 0.227
@@ -3231,9 +3231,9 @@
           70689
         ]
       },
-      "score": 89.1,
+      "score": 89.0,
       "sub_scores": {
-        "momentum": 0.721,
+        "momentum": 0.719,
         "trend": 1.0,
         "catalyst": 0.643,
         "trigger": 1.0
@@ -3244,7 +3244,7 @@
         "catalyst": 9.6,
         "trigger": 40.0
       },
-      "momentum_percentile": 80.0,
+      "momentum_percentile": 79.8,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -3624,24 +3624,24 @@
           7136434,
           9235692,
           7529394,
-          4978970,
+          4978969,
           1772808
         ]
       },
       "score": 88.7,
       "sub_scores": {
-        "momentum": 0.593,
+        "momentum": 0.592,
         "trend": 1.0,
         "catalyst": 0.792,
         "trigger": 1.0
       },
       "contributions": {
-        "momentum": 11.9,
+        "momentum": 11.8,
         "trend": 25.0,
         "catalyst": 11.9,
         "trigger": 40.0
       },
-      "momentum_percentile": 56.7,
+      "momentum_percentile": 56.6,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -4027,7 +4027,7 @@
       },
       "score": 87.3,
       "sub_scores": {
-        "momentum": 0.542,
+        "momentum": 0.541,
         "trend": 1.0,
         "catalyst": 0.766,
         "trigger": 1.0
@@ -4038,7 +4038,7 @@
         "catalyst": 11.5,
         "trigger": 40.0
       },
-      "momentum_percentile": 46.4,
+      "momentum_percentile": 46.2,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -4435,7 +4435,7 @@
         "catalyst": 12.3,
         "trigger": 40.0
       },
-      "momentum_percentile": 37.4,
+      "momentum_percentile": 37.3,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -4815,24 +4815,24 @@
           5055763,
           4184286,
           5009013,
-          3421183,
+          3421181,
           1250868
         ]
       },
       "score": 87.2,
       "sub_scores": {
-        "momentum": 0.613,
+        "momentum": 0.612,
         "trend": 1.0,
         "catalyst": 0.664,
         "trigger": 1.0
       },
       "contributions": {
-        "momentum": 12.3,
+        "momentum": 12.2,
         "trend": 25.0,
         "catalyst": 10.0,
         "trigger": 40.0
       },
-      "momentum_percentile": 61.4,
+      "momentum_percentile": 61.3,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -5217,15 +5217,15 @@
           1332272
         ]
       },
-      "score": 86.8,
+      "score": 86.9,
       "sub_scores": {
-        "momentum": 0.781,
+        "momentum": 0.782,
         "trend": 1.0,
         "catalyst": 0.833,
         "trigger": 1.0
       },
       "contributions": {
-        "momentum": 35.1,
+        "momentum": 35.2,
         "trend": 20.0,
         "catalyst": 16.7,
         "trigger": 15.0
@@ -6011,20 +6011,20 @@
           47372
         ]
       },
-      "score": 86.5,
+      "score": 86.4,
       "sub_scores": {
-        "momentum": 0.833,
+        "momentum": 0.831,
         "trend": 1.0,
         "catalyst": 0.85,
         "trigger": 0.8
       },
       "contributions": {
-        "momentum": 37.5,
+        "momentum": 37.4,
         "trend": 20.0,
         "catalyst": 17.0,
         "trigger": 12.0
       },
-      "momentum_percentile": 81.4,
+      "momentum_percentile": 81.2,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -6842,7 +6842,7 @@
       "catalyst_score": 0.488625,
       "catalyst_detail": {
         "earnings_date": "2027-04-19",
-        "days_to_earnings": 115,
+        "days_to_earnings": 114,
         "earnings_soon": false,
         "last_surprise_pct": 0.0547,
         "rec_trend": -0.319
@@ -7204,7 +7204,7 @@
       },
       "score": 84.6,
       "sub_scores": {
-        "momentum": 0.612,
+        "momentum": 0.611,
         "trend": 1.0,
         "catalyst": 0.489,
         "trigger": 1.0
@@ -7215,7 +7215,7 @@
         "catalyst": 7.3,
         "trigger": 40.0
       },
-      "momentum_percentile": 68.2,
+      "momentum_percentile": 68.1,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -8395,7 +8395,7 @@
       },
       "score": 83.6,
       "sub_scores": {
-        "momentum": 0.515,
+        "momentum": 0.514,
         "trend": 1.0,
         "catalyst": 0.555,
         "trigger": 1.0
@@ -8406,7 +8406,7 @@
         "catalyst": 8.3,
         "trigger": 40.0
       },
-      "momentum_percentile": 41.9,
+      "momentum_percentile": 41.8,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -9979,9 +9979,9 @@
           238395
         ]
       },
-      "score": 82.7,
+      "score": 82.6,
       "sub_scores": {
-        "momentum": 0.776,
+        "momentum": 0.775,
         "trend": 1.0,
         "catalyst": 0.787,
         "trigger": 0.8
@@ -9992,7 +9992,7 @@
         "catalyst": 15.7,
         "trigger": 12.0
       },
-      "momentum_percentile": 73.4,
+      "momentum_percentile": 73.2,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -11967,7 +11967,7 @@
         "catalyst": 15.7,
         "trigger": 3.0
       },
-      "momentum_percentile": 97.6,
+      "momentum_percentile": 97.7,
       "bucket": "watch",
       "confirmed": false,
       "regime_note": null
@@ -11991,7 +11991,7 @@
       "catalyst_score": 0.5057499999999999,
       "catalyst_detail": {
         "earnings_date": "2027-03-22",
-        "days_to_earnings": 87,
+        "days_to_earnings": 86,
         "earnings_soon": false,
         "last_surprise_pct": 0.1896,
         "rec_trend": -0.925
@@ -12347,7 +12347,7 @@
           2579997,
           1687930,
           1596593,
-          2589596,
+          2562446,
           683368
         ]
       },
@@ -13944,7 +13944,7 @@
         "catalyst": 15.8,
         "trigger": 5.2
       },
-      "momentum_percentile": 88.2,
+      "momentum_percentile": 88.3,
       "bucket": "watch",
       "confirmed": false,
       "regime_note": null
@@ -14324,7 +14324,7 @@
           10699140,
           4187726,
           5184972,
-          6059643,
+          6059642,
           1401434
         ]
       },
@@ -14341,7 +14341,7 @@
         "catalyst": 7.9,
         "trigger": 40.0
       },
-      "momentum_percentile": 31.1,
+      "momentum_percentile": 31.0,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -14719,7 +14719,7 @@
           19951099,
           9600030,
           7689778,
-          5075366,
+          5075365,
           3139253
         ]
       },
@@ -14760,7 +14760,7 @@
       "catalyst_score": 0.863,
       "catalyst_detail": {
         "earnings_date": "2027-03-23",
-        "days_to_earnings": 88,
+        "days_to_earnings": 87,
         "earnings_soon": false,
         "last_surprise_pct": 0.3491,
         "rec_trend": 0.452
@@ -15120,7 +15120,7 @@
       },
       "score": 80.9,
       "sub_scores": {
-        "momentum": 0.902,
+        "momentum": 0.903,
         "trend": 1.0,
         "catalyst": 0.863,
         "trigger": 0.2
@@ -15131,7 +15131,7 @@
         "catalyst": 17.3,
         "trigger": 3.0
       },
-      "momentum_percentile": 92.2,
+      "momentum_percentile": 92.3,
       "bucket": "watch",
       "confirmed": false,
       "regime_note": null
@@ -15155,7 +15155,7 @@
       "catalyst_score": 0.56275,
       "catalyst_detail": {
         "earnings_date": "2027-04-21",
-        "days_to_earnings": 117,
+        "days_to_earnings": 116,
         "earnings_soon": false,
         "last_surprise_pct": -0.0122,
         "rec_trend": 0.312
@@ -15517,7 +15517,7 @@
       },
       "score": 80.9,
       "sub_scores": {
-        "momentum": 0.372,
+        "momentum": 0.371,
         "trend": 1.0,
         "catalyst": 0.563,
         "trigger": 1.0
@@ -15528,7 +15528,7 @@
         "catalyst": 8.4,
         "trigger": 40.0
       },
-      "momentum_percentile": 27.3,
+      "momentum_percentile": 27.2,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -16309,7 +16309,7 @@
       },
       "score": 80.6,
       "sub_scores": {
-        "momentum": 0.576,
+        "momentum": 0.575,
         "trend": 1.0,
         "catalyst": 0.271,
         "trigger": 1.0
@@ -16320,7 +16320,7 @@
         "catalyst": 4.1,
         "trigger": 40.0
       },
-      "momentum_percentile": 54.8,
+      "momentum_percentile": 54.7,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -16717,7 +16717,7 @@
         "catalyst": 7.5,
         "trigger": 40.0
       },
-      "momentum_percentile": 23.8,
+      "momentum_percentile": 23.7,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -16741,7 +16741,7 @@
       "catalyst_score": 0.40199999999999997,
       "catalyst_detail": {
         "earnings_date": "2027-04-19",
-        "days_to_earnings": 115,
+        "days_to_earnings": 114,
         "earnings_soon": false,
         "last_surprise_pct": 0.0062,
         "rec_trend": -0.423
@@ -17103,18 +17103,18 @@
       },
       "score": 79.4,
       "sub_scores": {
-        "momentum": 0.418,
+        "momentum": 0.417,
         "trend": 1.0,
         "catalyst": 0.402,
         "trigger": 1.0
       },
       "contributions": {
-        "momentum": 8.4,
+        "momentum": 8.3,
         "trend": 25.0,
         "catalyst": 6.0,
         "trigger": 40.0
       },
-      "momentum_percentile": 29.9,
+      "momentum_percentile": 29.8,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -17511,7 +17511,7 @@
         "catalyst": 7.5,
         "trigger": 40.0
       },
-      "momentum_percentile": 19.8,
+      "momentum_percentile": 19.7,
       "bucket": "strong_buy",
       "confirmed": true,
       "regime_note": null
@@ -18294,7 +18294,7 @@
       },
       "score": 61.3,
       "sub_scores": {
-        "momentum": 0.195,
+        "momentum": 0.194,
         "trend": 0.4,
         "catalyst": 0.494,
         "trigger": 1.0
@@ -18329,7 +18329,7 @@
       "catalyst_score": 0.64975,
       "catalyst_detail": {
         "earnings_date": "2027-04-19",
-        "days_to_earnings": 115,
+        "days_to_earnings": 114,
         "earnings_soon": false,
         "last_surprise_pct": 0.0484,
         "rec_trend": 0.357
@@ -18702,7 +18702,7 @@
         "catalyst": 9.8,
         "trigger": 40.0
       },
-      "momentum_percentile": 6.4,
+      "momentum_percentile": 6.3,
       "bucket": "watch",
       "confirmed": true,
       "regime_note": null
@@ -19215,6 +19215,17 @@
       "high": 67.7,
       "asof": "2026-12-24"
     },
+    "ATRC": {
+      "price": 60.19,
+      "ema_fast": 59.94,
+      "ema_slow": 58.07,
+      "atr": 2.761,
+      "rsi": 52.0,
+      "open": 59.79,
+      "low": 59.79,
+      "high": 61.35,
+      "asof": "2026-12-24"
+    },
     "SLDE": {
       "price": 26.65,
       "ema_fast": 25.71,
@@ -19270,17 +19281,6 @@
       "high": 71.34,
       "asof": "2026-12-24"
     },
-    "ATRC": {
-      "price": 60.19,
-      "ema_fast": 59.94,
-      "ema_slow": 58.07,
-      "atr": 2.761,
-      "rsi": 52.0,
-      "open": 59.79,
-      "low": 59.79,
-      "high": 61.35,
-      "asof": "2026-12-24"
-    },
     "OSPN": {
       "price": 26.38,
       "ema_fast": 25.13,
@@ -19303,17 +19303,6 @@
       "high": 33.51,
       "asof": "2026-12-24"
     },
-    "BTSG": {
-      "price": 69.23,
-      "ema_fast": 67.96,
-      "ema_slow": 66.41,
-      "atr": 2.549,
-      "rsi": 54.6,
-      "open": 70.0,
-      "low": 69.09,
-      "high": 70.4,
-      "asof": "2026-12-24"
-    },
     "CDNA": {
       "price": 82.63,
       "ema_fast": 83.59,
@@ -19334,6 +19323,17 @@
       "open": 19.05,
       "low": 18.95,
       "high": 19.29,
+      "asof": "2026-12-24"
+    },
+    "BTSG": {
+      "price": 69.23,
+      "ema_fast": 67.96,
+      "ema_slow": 66.41,
+      "atr": 2.549,
+      "rsi": 54.6,
+      "open": 70.0,
+      "low": 69.09,
+      "high": 70.4,
       "asof": "2026-12-24"
     },
     "RELY": {
@@ -19446,17 +19446,6 @@
       "high": 19.3,
       "asof": "2026-12-24"
     },
-    "IDT": {
-      "price": 78.73,
-      "ema_fast": 78.06,
-      "ema_slow": 77.46,
-      "atr": 2.391,
-      "rsi": 52.9,
-      "open": 78.65,
-      "low": 78.12,
-      "high": 78.96,
-      "asof": "2026-12-24"
-    },
     "RDWR": {
       "price": 48.29,
       "ema_fast": 42.77,
@@ -19466,6 +19455,17 @@
       "open": 48.19,
       "low": 47.6,
       "high": 48.84,
+      "asof": "2026-12-24"
+    },
+    "IDT": {
+      "price": 78.73,
+      "ema_fast": 78.06,
+      "ema_slow": 77.46,
+      "atr": 2.391,
+      "rsi": 52.9,
+      "open": 78.65,
+      "low": 78.12,
+      "high": 78.96,
       "asof": "2026-12-24"
     },
     "RLAY": {
@@ -19644,17 +19644,6 @@
       "high": 35.51,
       "asof": "2026-12-24"
     },
-    "PRGO": {
-      "price": 16.78,
-      "ema_fast": 16.07,
-      "ema_slow": 15.76,
-      "atr": 0.629,
-      "rsi": 58.7,
-      "open": 16.67,
-      "low": 16.54,
-      "high": 16.89,
-      "asof": "2026-12-24"
-    },
     "TBBB": {
       "price": 64.33,
       "ema_fast": 65.39,
@@ -19664,6 +19653,17 @@
       "open": 65.47,
       "low": 64.27,
       "high": 65.47,
+      "asof": "2026-12-24"
+    },
+    "PRGO": {
+      "price": 16.78,
+      "ema_fast": 16.07,
+      "ema_slow": 15.76,
+      "atr": 0.629,
+      "rsi": 58.7,
+      "open": 16.67,
+      "low": 16.54,
+      "high": 16.89,
       "asof": "2026-12-24"
     },
     "GMAB": {
@@ -19776,6 +19776,17 @@
       "high": 81.95,
       "asof": "2026-12-24"
     },
+    "GEO": {
+      "price": 32.92,
+      "ema_fast": 33.25,
+      "ema_slow": 32.03,
+      "atr": 1.274,
+      "rsi": 50.2,
+      "open": 34.5,
+      "low": 32.87,
+      "high": 34.5,
+      "asof": "2026-12-24"
+    },
     "EXLS": {
       "price": 45.45,
       "ema_fast": 44.25,
@@ -19809,17 +19820,6 @@
       "high": 49.77,
       "asof": "2026-12-24"
     },
-    "GTLB": {
-      "price": 53.01,
-      "ema_fast": 50.97,
-      "ema_slow": 49.9,
-      "atr": 2.656,
-      "rsi": 57.0,
-      "open": 52.88,
-      "low": 52.66,
-      "high": 53.77,
-      "asof": "2026-12-24"
-    },
     "EFOR": {
       "price": 36.64,
       "ema_fast": 36.2,
@@ -19829,6 +19829,17 @@
       "open": 36.99,
       "low": 36.49,
       "high": 37.19,
+      "asof": "2026-12-24"
+    },
+    "GTLB": {
+      "price": 53.01,
+      "ema_fast": 50.97,
+      "ema_slow": 49.9,
+      "atr": 2.656,
+      "rsi": 57.0,
+      "open": 52.88,
+      "low": 52.66,
+      "high": 53.77,
       "asof": "2026-12-24"
     },
     "SEI": {
@@ -19897,17 +19908,6 @@
       "high": 19.14,
       "asof": "2026-12-24"
     },
-    "EXPO": {
-      "price": 94.36,
-      "ema_fast": 92.3,
-      "ema_slow": 87.01,
-      "atr": 2.172,
-      "rsi": 62.0,
-      "open": 92.78,
-      "low": 92.78,
-      "high": 95.27,
-      "asof": "2026-12-24"
-    },
     "SAIL": {
       "price": 28.02,
       "ema_fast": 25.41,
@@ -19917,6 +19917,17 @@
       "open": 27.85,
       "low": 27.83,
       "high": 28.58,
+      "asof": "2026-12-24"
+    },
+    "EXPO": {
+      "price": 94.36,
+      "ema_fast": 92.3,
+      "ema_slow": 87.01,
+      "atr": 2.172,
+      "rsi": 62.0,
+      "open": 92.78,
+      "low": 92.78,
+      "high": 95.27,
       "asof": "2026-12-24"
     },
     "UNFI": {
@@ -19963,17 +19974,6 @@
       "high": 16.9,
       "asof": "2026-12-24"
     },
-    "TAK": {
-      "price": 21.67,
-      "ema_fast": 21.72,
-      "ema_slow": 21.18,
-      "atr": 0.41,
-      "rsi": 50.1,
-      "open": 21.58,
-      "low": 21.55,
-      "high": 21.7,
-      "asof": "2026-12-24"
-    },
     "QMCO": {
       "price": 20.86,
       "ema_fast": 17.11,
@@ -19983,6 +19983,17 @@
       "open": 19.6,
       "low": 19.35,
       "high": 21.8,
+      "asof": "2026-12-24"
+    },
+    "TAK": {
+      "price": 21.67,
+      "ema_fast": 21.72,
+      "ema_slow": 21.18,
+      "atr": 0.41,
+      "rsi": 50.1,
+      "open": 21.58,
+      "low": 21.55,
+      "high": 21.7,
       "asof": "2026-12-24"
     },
     "CYRX": {
@@ -20005,17 +20016,6 @@
       "open": 51.46,
       "low": 51.1,
       "high": 52.12,
-      "asof": "2026-12-24"
-    },
-    "SNY": {
-      "price": 54.19,
-      "ema_fast": 52.31,
-      "ema_slow": 49.56,
-      "atr": 0.929,
-      "rsi": 65.8,
-      "open": 53.89,
-      "low": 53.86,
-      "high": 54.21,
       "asof": "2026-12-24"
     },
     "FLYW": {
@@ -20051,15 +20051,15 @@
       "high": 55.48,
       "asof": "2026-12-24"
     },
-    "YOU": {
-      "price": 54.55,
-      "ema_fast": 54.29,
-      "ema_slow": 52.44,
-      "atr": 3.178,
-      "rsi": 51.4,
-      "open": 53.48,
-      "low": 53.48,
-      "high": 55.04,
+    "SNY": {
+      "price": 54.19,
+      "ema_fast": 52.31,
+      "ema_slow": 49.56,
+      "atr": 0.929,
+      "rsi": 65.8,
+      "open": 53.89,
+      "low": 53.86,
+      "high": 54.21,
       "asof": "2026-12-24"
     },
     "ALMR": {
@@ -20071,6 +20071,17 @@
       "open": 34.97,
       "low": 33.94,
       "high": 35.3,
+      "asof": "2026-12-24"
+    },
+    "YOU": {
+      "price": 54.55,
+      "ema_fast": 54.29,
+      "ema_slow": 52.44,
+      "atr": 3.178,
+      "rsi": 51.4,
+      "open": 53.48,
+      "low": 53.48,
+      "high": 55.04,
       "asof": "2026-12-24"
     },
     "BJRI": {
@@ -20139,17 +20150,6 @@
       "high": 10.8,
       "asof": "2026-12-24"
     },
-    "ARXS": {
-      "price": 56.65,
-      "ema_fast": 54.57,
-      "ema_slow": 53.14,
-      "atr": 2.316,
-      "rsi": 57.7,
-      "open": 56.47,
-      "low": 56.15,
-      "high": 57.16,
-      "asof": "2026-12-24"
-    },
     "WBI": {
       "price": 33.31,
       "ema_fast": 29.52,
@@ -20159,6 +20159,17 @@
       "open": 32.84,
       "low": 32.61,
       "high": 33.7,
+      "asof": "2026-12-24"
+    },
+    "ARXS": {
+      "price": 56.65,
+      "ema_fast": 54.57,
+      "ema_slow": 53.14,
+      "atr": 2.316,
+      "rsi": 57.7,
+      "open": 56.47,
+      "low": 56.15,
+      "high": 57.16,
       "asof": "2026-12-24"
     },
     "BAX": {
@@ -20227,17 +20238,6 @@
       "high": 64.99,
       "asof": "2026-12-24"
     },
-    "CP": {
-      "price": 93.21,
-      "ema_fast": 91.23,
-      "ema_slow": 91.13,
-      "atr": 1.754,
-      "rsi": 56.6,
-      "open": 93.09,
-      "low": 92.92,
-      "high": 93.71,
-      "asof": "2026-12-24"
-    },
     "PRG": {
       "price": 46.03,
       "ema_fast": 43.75,
@@ -20258,6 +20258,17 @@
       "open": 53.06,
       "low": 53.06,
       "high": 53.75,
+      "asof": "2026-12-24"
+    },
+    "CP": {
+      "price": 93.21,
+      "ema_fast": 91.23,
+      "ema_slow": 91.13,
+      "atr": 1.754,
+      "rsi": 56.6,
+      "open": 93.09,
+      "low": 92.92,
+      "high": 93.71,
       "asof": "2026-12-24"
     },
     "SONO": {
@@ -20293,17 +20304,6 @@
       "high": 43.58,
       "asof": "2026-12-24"
     },
-    "ENOV": {
-      "price": 29.01,
-      "ema_fast": 27.79,
-      "ema_slow": 26.12,
-      "atr": 1.324,
-      "rsi": 58.4,
-      "open": 29.18,
-      "low": 28.94,
-      "high": 29.42,
-      "asof": "2026-12-24"
-    },
     "NEO": {
       "price": 18.3,
       "ema_fast": 17.76,
@@ -20324,6 +20324,17 @@
       "open": 33.43,
       "low": 33.43,
       "high": 34.08,
+      "asof": "2026-12-24"
+    },
+    "ENOV": {
+      "price": 29.01,
+      "ema_fast": 27.79,
+      "ema_slow": 26.12,
+      "atr": 1.324,
+      "rsi": 58.4,
+      "open": 29.18,
+      "low": 28.94,
+      "high": 29.42,
       "asof": "2026-12-24"
     },
     "SG": {
@@ -20359,17 +20370,6 @@
       "high": 74.21,
       "asof": "2026-12-24"
     },
-    "RPRX": {
-      "price": 67.37,
-      "ema_fast": 68.27,
-      "ema_slow": 67.0,
-      "atr": 1.34,
-      "rsi": 44.5,
-      "open": 67.15,
-      "low": 67.1,
-      "high": 67.53,
-      "asof": "2026-12-24"
-    },
     "FOX": {
       "price": 66.17,
       "ema_fast": 62.51,
@@ -20379,6 +20379,17 @@
       "open": 65.23,
       "low": 65.23,
       "high": 66.23,
+      "asof": "2026-12-24"
+    },
+    "RPRX": {
+      "price": 67.37,
+      "ema_fast": 68.27,
+      "ema_slow": 67.0,
+      "atr": 1.34,
+      "rsi": 44.5,
+      "open": 67.15,
+      "low": 67.1,
+      "high": 67.53,
       "asof": "2026-12-24"
     },
     "GM": {
@@ -20447,17 +20458,6 @@
       "high": 56.66,
       "asof": "2026-12-24"
     },
-    "GRDN": {
-      "price": 50.91,
-      "ema_fast": 51.39,
-      "ema_slow": 48.58,
-      "atr": 1.852,
-      "rsi": 50.7,
-      "open": 51.02,
-      "low": 50.49,
-      "high": 51.35,
-      "asof": "2026-12-24"
-    },
     "AMPH": {
       "price": 30.29,
       "ema_fast": 29.33,
@@ -20467,6 +20467,17 @@
       "open": 30.09,
       "low": 30.0,
       "high": 30.52,
+      "asof": "2026-12-24"
+    },
+    "GRDN": {
+      "price": 50.91,
+      "ema_fast": 51.39,
+      "ema_slow": 48.58,
+      "atr": 1.852,
+      "rsi": 50.7,
+      "open": 51.02,
+      "low": 50.49,
+      "high": 51.35,
       "asof": "2026-12-24"
     },
     "CTS": {
@@ -20502,17 +20513,6 @@
       "high": 51.13,
       "asof": "2026-12-24"
     },
-    "ARMK": {
-      "price": 60.92,
-      "ema_fast": 58.96,
-      "ema_slow": 57.54,
-      "atr": 1.382,
-      "rsi": 62.5,
-      "open": 60.5,
-      "low": 60.35,
-      "high": 61.01,
-      "asof": "2026-12-24"
-    },
     "XEL": {
       "price": 80.22,
       "ema_fast": 78.96,
@@ -20522,6 +20522,17 @@
       "open": 79.49,
       "low": 79.31,
       "high": 80.22,
+      "asof": "2026-12-24"
+    },
+    "ARMK": {
+      "price": 60.92,
+      "ema_fast": 58.96,
+      "ema_slow": 57.54,
+      "atr": 1.382,
+      "rsi": 62.5,
+      "open": 60.5,
+      "low": 60.35,
+      "high": 61.01,
       "asof": "2026-12-24"
     },
     "ADT": {
@@ -20557,17 +20568,6 @@
       "high": 26.61,
       "asof": "2026-12-24"
     },
-    "EFXT": {
-      "price": 23.19,
-      "ema_fast": 21.5,
-      "ema_slow": 21.41,
-      "atr": 0.873,
-      "rsi": 63.9,
-      "open": 23.02,
-      "low": 23.02,
-      "high": 23.34,
-      "asof": "2026-12-24"
-    },
     "DOCU": {
       "price": 80.84,
       "ema_fast": 80.67,
@@ -20577,6 +20577,17 @@
       "open": 79.7,
       "low": 79.66,
       "high": 81.49,
+      "asof": "2026-12-24"
+    },
+    "EFXT": {
+      "price": 23.19,
+      "ema_fast": 21.5,
+      "ema_slow": 21.41,
+      "atr": 0.873,
+      "rsi": 63.9,
+      "open": 23.02,
+      "low": 23.02,
+      "high": 23.34,
       "asof": "2026-12-24"
     },
     "EXEL": {
@@ -20601,17 +20612,6 @@
       "high": 27.09,
       "asof": "2026-12-24"
     },
-    "AHR": {
-      "price": 66.31,
-      "ema_fast": 62.25,
-      "ema_slow": 59.32,
-      "atr": 1.327,
-      "rsi": 77.2,
-      "open": 65.13,
-      "low": 64.89,
-      "high": 66.32,
-      "asof": "2026-12-24"
-    },
     "NTCT": {
       "price": 39.14,
       "ema_fast": 36.91,
@@ -20621,6 +20621,17 @@
       "open": 39.31,
       "low": 38.9,
       "high": 39.56,
+      "asof": "2026-12-24"
+    },
+    "AHR": {
+      "price": 66.31,
+      "ema_fast": 62.25,
+      "ema_slow": 59.32,
+      "atr": 1.327,
+      "rsi": 77.2,
+      "open": 65.13,
+      "low": 64.89,
+      "high": 66.32,
       "asof": "2026-12-24"
     },
     "DHC": {
@@ -20645,17 +20656,6 @@
       "high": 88.0,
       "asof": "2026-12-24"
     },
-    "SMMT": {
-      "price": 22.61,
-      "ema_fast": 22.08,
-      "ema_slow": 19.51,
-      "atr": 1.648,
-      "rsi": 55.7,
-      "open": 22.5,
-      "low": 22.38,
-      "high": 22.9,
-      "asof": "2026-12-24"
-    },
     "SOLV": {
       "price": 90.23,
       "ema_fast": 87.27,
@@ -20665,6 +20665,17 @@
       "open": 88.97,
       "low": 88.74,
       "high": 90.53,
+      "asof": "2026-12-24"
+    },
+    "SMMT": {
+      "price": 22.61,
+      "ema_fast": 22.08,
+      "ema_slow": 19.51,
+      "atr": 1.648,
+      "rsi": 55.7,
+      "open": 22.5,
+      "low": 22.38,
+      "high": 22.9,
       "asof": "2026-12-24"
     },
     "OMC": {
@@ -20711,6 +20722,17 @@
       "high": 36.71,
       "asof": "2026-12-24"
     },
+    "TRP": {
+      "price": 68.9,
+      "ema_fast": 65.95,
+      "ema_slow": 64.57,
+      "atr": 1.256,
+      "rsi": 67.9,
+      "open": 68.63,
+      "low": 68.54,
+      "high": 69.14,
+      "asof": "2026-12-24"
+    },
     "CUBE": {
       "price": 44.32,
       "ema_fast": 43.81,
@@ -20733,17 +20755,6 @@
       "high": 47.09,
       "asof": "2026-12-24"
     },
-    "TRP": {
-      "price": 68.9,
-      "ema_fast": 65.95,
-      "ema_slow": 64.57,
-      "atr": 1.256,
-      "rsi": 67.9,
-      "open": 68.63,
-      "low": 68.54,
-      "high": 69.14,
-      "asof": "2026-12-24"
-    },
     "SKWD": {
       "price": 64.1,
       "ema_fast": 62.46,
@@ -20755,17 +20766,6 @@
       "high": 64.33,
       "asof": "2026-12-24"
     },
-    "DXC": {
-      "price": 14.36,
-      "ema_fast": 14.56,
-      "ema_slow": 14.23,
-      "atr": 0.652,
-      "rsi": 48.1,
-      "open": 14.19,
-      "low": 14.13,
-      "high": 14.4,
-      "asof": "2026-12-24"
-    },
     "BBNX": {
       "price": 26.25,
       "ema_fast": 21.88,
@@ -20775,6 +20775,17 @@
       "open": 25.52,
       "low": 25.5,
       "high": 26.43,
+      "asof": "2026-12-24"
+    },
+    "DXC": {
+      "price": 14.36,
+      "ema_fast": 14.56,
+      "ema_slow": 14.23,
+      "atr": 0.652,
+      "rsi": 48.1,
+      "open": 14.19,
+      "low": 14.13,
+      "high": 14.4,
       "asof": "2026-12-24"
     },
     "BATRK": {
@@ -20821,17 +20832,6 @@
       "high": 74.9,
       "asof": "2026-12-24"
     },
-    "MEOH": {
-      "price": 61.08,
-      "ema_fast": 60.76,
-      "ema_slow": 61.86,
-      "atr": 2.006,
-      "rsi": 49.4,
-      "open": 60.23,
-      "low": 60.23,
-      "high": 61.26,
-      "asof": "2026-12-24"
-    },
     "GPN": {
       "price": 90.33,
       "ema_fast": 89.46,
@@ -20841,6 +20841,17 @@
       "open": 89.86,
       "low": 89.72,
       "high": 90.6,
+      "asof": "2026-12-24"
+    },
+    "MEOH": {
+      "price": 61.08,
+      "ema_fast": 60.76,
+      "ema_slow": 61.86,
+      "atr": 2.006,
+      "rsi": 49.4,
+      "open": 60.23,
+      "low": 60.23,
+      "high": 61.26,
       "asof": "2026-12-24"
     },
     "TREX": {
@@ -20909,17 +20920,6 @@
       "high": 53.03,
       "asof": "2026-12-24"
     },
-    "VSNT": {
-      "price": 42.74,
-      "ema_fast": 37.72,
-      "ema_slow": 36.06,
-      "atr": 1.479,
-      "rsi": 75.8,
-      "open": 40.97,
-      "low": 40.97,
-      "high": 42.81,
-      "asof": "2026-12-24"
-    },
     "FLS": {
       "price": 84.65,
       "ema_fast": 82.33,
@@ -20929,6 +20929,17 @@
       "open": 84.56,
       "low": 84.08,
       "high": 85.13,
+      "asof": "2026-12-24"
+    },
+    "VSNT": {
+      "price": 42.74,
+      "ema_fast": 37.72,
+      "ema_slow": 36.06,
+      "atr": 1.479,
+      "rsi": 75.8,
+      "open": 40.97,
+      "low": 40.97,
+      "high": 42.81,
       "asof": "2026-12-24"
     },
     "EVER": {
@@ -20964,17 +20975,6 @@
       "high": 53.59,
       "asof": "2026-12-24"
     },
-    "SOLS": {
-      "price": 71.93,
-      "ema_fast": 70.08,
-      "ema_slow": 66.83,
-      "atr": 2.417,
-      "rsi": 57.5,
-      "open": 72.13,
-      "low": 71.42,
-      "high": 72.28,
-      "asof": "2026-12-24"
-    },
     "LBTYK": {
       "price": 12.27,
       "ema_fast": 11.29,
@@ -20984,6 +20984,17 @@
       "open": 12.26,
       "low": 12.11,
       "high": 12.37,
+      "asof": "2026-12-24"
+    },
+    "SOLS": {
+      "price": 71.93,
+      "ema_fast": 70.08,
+      "ema_slow": 66.83,
+      "atr": 2.417,
+      "rsi": 57.5,
+      "open": 72.13,
+      "low": 71.42,
+      "high": 72.28,
       "asof": "2026-12-24"
     },
     "CBRL": {
@@ -21107,17 +21118,6 @@
       "high": 30.09,
       "asof": "2026-12-24"
     },
-    "OGE": {
-      "price": 50.73,
-      "ema_fast": 50.34,
-      "ema_slow": 49.87,
-      "atr": 0.757,
-      "rsi": 54.4,
-      "open": 50.35,
-      "low": 50.13,
-      "high": 50.8,
-      "asof": "2026-12-24"
-    },
     "MPLX": {
       "price": 59.34,
       "ema_fast": 57.52,
@@ -21127,6 +21127,17 @@
       "open": 58.67,
       "low": 58.67,
       "high": 59.59,
+      "asof": "2026-12-24"
+    },
+    "OGE": {
+      "price": 50.73,
+      "ema_fast": 50.34,
+      "ema_slow": 49.87,
+      "atr": 0.757,
+      "rsi": 54.4,
+      "open": 50.35,
+      "low": 50.13,
+      "high": 50.8,
       "asof": "2026-12-24"
     },
     "CALX": {
@@ -21151,17 +21162,6 @@
       "high": 12.47,
       "asof": "2026-12-24"
     },
-    "APLE": {
-      "price": 18.57,
-      "ema_fast": 19.09,
-      "ema_slow": 18.75,
-      "atr": 0.449,
-      "rsi": 41.9,
-      "open": 18.7,
-      "low": 18.52,
-      "high": 18.71,
-      "asof": "2026-12-24"
-    },
     "VOD": {
       "price": 16.35,
       "ema_fast": 15.28,
@@ -21171,6 +21171,17 @@
       "open": 16.2,
       "low": 16.16,
       "high": 16.35,
+      "asof": "2026-12-24"
+    },
+    "APLE": {
+      "price": 18.57,
+      "ema_fast": 19.09,
+      "ema_slow": 18.75,
+      "atr": 0.449,
+      "rsi": 41.9,
+      "open": 18.7,
+      "low": 18.52,
+      "high": 18.71,
       "asof": "2026-12-24"
     },
     "OPCH": {
@@ -21217,17 +21228,6 @@
       "high": 33.84,
       "asof": "2026-12-24"
     },
-    "GXO": {
-      "price": 58.55,
-      "ema_fast": 56.35,
-      "ema_slow": 54.35,
-      "atr": 1.592,
-      "rsi": 61.7,
-      "open": 57.88,
-      "low": 57.88,
-      "high": 58.55,
-      "asof": "2026-12-24"
-    },
     "EMBJ": {
       "price": 20.51,
       "ema_fast": 19.58,
@@ -21237,6 +21237,17 @@
       "open": 20.49,
       "low": 20.34,
       "high": 20.67,
+      "asof": "2026-12-24"
+    },
+    "GXO": {
+      "price": 58.55,
+      "ema_fast": 56.35,
+      "ema_slow": 54.35,
+      "atr": 1.592,
+      "rsi": 61.7,
+      "open": 57.88,
+      "low": 57.88,
+      "high": 58.55,
       "asof": "2026-12-24"
     },
     "PHG": {
@@ -21250,17 +21261,6 @@
       "high": 29.21,
       "asof": "2026-12-24"
     },
-    "G": {
-      "price": 43.35,
-      "ema_fast": 43.2,
-      "ema_slow": 41.8,
-      "atr": 1.156,
-      "rsi": 52.2,
-      "open": 43.42,
-      "low": 43.1,
-      "high": 43.57,
-      "asof": "2026-12-24"
-    },
     "FWRG": {
       "price": 13.94,
       "ema_fast": 13.67,
@@ -21272,6 +21272,17 @@
       "high": 14.17,
       "asof": "2026-12-24"
     },
+    "G": {
+      "price": 43.35,
+      "ema_fast": 43.2,
+      "ema_slow": 41.8,
+      "atr": 1.156,
+      "rsi": 52.2,
+      "open": 43.42,
+      "low": 43.1,
+      "high": 43.57,
+      "asof": "2026-12-24"
+    },
     "ARLO": {
       "price": 14.57,
       "ema_fast": 14.1,
@@ -21281,17 +21292,6 @@
       "open": 14.56,
       "low": 14.53,
       "high": 14.73,
-      "asof": "2026-12-24"
-    },
-    "HMC": {
-      "price": 35.36,
-      "ema_fast": 34.34,
-      "ema_slow": 33.85,
-      "atr": 0.773,
-      "rsi": 58.8,
-      "open": 34.94,
-      "low": 34.81,
-      "high": 35.38,
       "asof": "2026-12-24"
     },
     "CART": {
@@ -21336,6 +21336,17 @@
       "open": 51.74,
       "low": 51.18,
       "high": 52.07,
+      "asof": "2026-12-24"
+    },
+    "HMC": {
+      "price": 35.36,
+      "ema_fast": 34.34,
+      "ema_slow": 33.85,
+      "atr": 0.773,
+      "rsi": 58.8,
+      "open": 34.94,
+      "low": 34.81,
+      "high": 35.38,
       "asof": "2026-12-24"
     },
     "TOST": {
@@ -21393,17 +21404,6 @@
       "high": 37.48,
       "asof": "2026-12-24"
     },
-    "HG": {
-      "price": 36.28,
-      "ema_fast": 36.18,
-      "ema_slow": 36.35,
-      "atr": 0.863,
-      "rsi": 49.4,
-      "open": 36.35,
-      "low": 36.04,
-      "high": 36.49,
-      "asof": "2026-12-24"
-    },
     "HRMY": {
       "price": 41.28,
       "ema_fast": 37.52,
@@ -21426,15 +21426,15 @@
       "high": 42.27,
       "asof": "2026-12-24"
     },
-    "TX": {
-      "price": 53.35,
-      "ema_fast": 51.39,
-      "ema_slow": 51.8,
-      "atr": 1.541,
-      "rsi": 59.3,
-      "open": 53.36,
-      "low": 53.23,
-      "high": 53.84,
+    "HG": {
+      "price": 36.28,
+      "ema_fast": 36.18,
+      "ema_slow": 36.35,
+      "atr": 0.863,
+      "rsi": 49.4,
+      "open": 36.35,
+      "low": 36.04,
+      "high": 36.49,
       "asof": "2026-12-24"
     },
     "GEHC": {
@@ -21446,6 +21446,17 @@
       "open": 78.69,
       "low": 78.69,
       "high": 79.83,
+      "asof": "2026-12-24"
+    },
+    "TX": {
+      "price": 53.35,
+      "ema_fast": 51.39,
+      "ema_slow": 51.8,
+      "atr": 1.541,
+      "rsi": 59.3,
+      "open": 53.36,
+      "low": 53.23,
+      "high": 53.84,
       "asof": "2026-12-24"
     },
     "DRH": {
@@ -21503,17 +21514,6 @@
       "high": 22.68,
       "asof": "2026-12-24"
     },
-    "EPD": {
-      "price": 38.17,
-      "ema_fast": 36.89,
-      "ema_slow": 36.94,
-      "atr": 0.675,
-      "rsi": 61.7,
-      "open": 37.45,
-      "low": 37.41,
-      "high": 38.17,
-      "asof": "2026-12-24"
-    },
     "SARO": {
       "price": 29.0,
       "ema_fast": 28.64,
@@ -21523,6 +21523,17 @@
       "open": 29.03,
       "low": 28.73,
       "high": 29.14,
+      "asof": "2026-12-24"
+    },
+    "EPD": {
+      "price": 38.17,
+      "ema_fast": 36.89,
+      "ema_slow": 36.94,
+      "atr": 0.675,
+      "rsi": 61.7,
+      "open": 37.45,
+      "low": 37.41,
+      "high": 38.17,
       "asof": "2026-12-24"
     },
     "RDY": {
@@ -21558,17 +21569,6 @@
       "high": 28.28,
       "asof": "2026-12-24"
     },
-    "ALC": {
-      "price": 78.83,
-      "ema_fast": 75.68,
-      "ema_slow": 73.76,
-      "atr": 1.58,
-      "rsi": 63.2,
-      "open": 78.49,
-      "low": 78.2,
-      "high": 78.95,
-      "asof": "2026-12-24"
-    },
     "RCI": {
       "price": 38.67,
       "ema_fast": 36.61,
@@ -21580,15 +21580,15 @@
       "high": 38.71,
       "asof": "2026-12-24"
     },
-    "CAE": {
-      "price": 29.76,
-      "ema_fast": 28.98,
-      "ema_slow": 27.78,
-      "atr": 0.605,
+    "ALC": {
+      "price": 78.83,
+      "ema_fast": 75.68,
+      "ema_slow": 73.76,
+      "atr": 1.58,
       "rsi": 63.2,
-      "open": 29.86,
-      "low": 29.66,
-      "high": 29.86,
+      "open": 78.49,
+      "low": 78.2,
+      "high": 78.95,
       "asof": "2026-12-24"
     },
     "SO": {
@@ -21611,6 +21611,17 @@
       "open": 39.79,
       "low": 39.62,
       "high": 39.95,
+      "asof": "2026-12-24"
+    },
+    "CAE": {
+      "price": 29.76,
+      "ema_fast": 28.98,
+      "ema_slow": 27.78,
+      "atr": 0.605,
+      "rsi": 63.2,
+      "open": 29.86,
+      "low": 29.66,
+      "high": 29.86,
       "asof": "2026-12-24"
     },
     "GIB": {
@@ -21723,17 +21734,6 @@
       "high": 21.01,
       "asof": "2026-12-24"
     },
-    "PSO": {
-      "price": 17.15,
-      "ema_fast": 16.83,
-      "ema_slow": 16.89,
-      "atr": 0.308,
-      "rsi": 56.0,
-      "open": 17.0,
-      "low": 16.98,
-      "high": 17.15,
-      "asof": "2026-12-24"
-    },
     "COLD": {
       "price": 15.87,
       "ema_fast": 15.47,
@@ -21754,6 +21754,17 @@
       "open": 59.31,
       "low": 59.15,
       "high": 59.51,
+      "asof": "2026-12-24"
+    },
+    "PSO": {
+      "price": 17.15,
+      "ema_fast": 16.83,
+      "ema_slow": 16.89,
+      "atr": 0.308,
+      "rsi": 56.0,
+      "open": 17.0,
+      "low": 16.98,
+      "high": 17.15,
       "asof": "2026-12-24"
     },
     "BRX": {
@@ -22108,17 +22119,6 @@
       "high": 82.8,
       "asof": "2026-12-24"
     },
-    "CMPS": {
-      "price": 11.51,
-      "ema_fast": 10.13,
-      "ema_slow": 10.22,
-      "atr": 0.713,
-      "rsi": 66.8,
-      "open": 11.18,
-      "low": 11.18,
-      "high": 11.97,
-      "asof": "2026-12-24"
-    },
     "UDR": {
       "price": 38.71,
       "ema_fast": 37.09,
@@ -22139,6 +22139,17 @@
       "open": 58.61,
       "low": 58.41,
       "high": 59.04,
+      "asof": "2026-12-24"
+    },
+    "CMPS": {
+      "price": 11.51,
+      "ema_fast": 10.13,
+      "ema_slow": 10.22,
+      "atr": 0.713,
+      "rsi": 66.8,
+      "open": 11.18,
+      "low": 11.18,
+      "high": 11.97,
       "asof": "2026-12-24"
     },
     "COWG": {
@@ -22196,17 +22207,6 @@
       "high": 34.03,
       "asof": "2026-12-24"
     },
-    "CVNA": {
-      "price": 80.65,
-      "ema_fast": 76.68,
-      "ema_slow": 72.66,
-      "atr": 2.893,
-      "rsi": 63.3,
-      "open": 81.84,
-      "low": 80.59,
-      "high": 82.0,
-      "asof": "2026-12-24"
-    },
     "CWST": {
       "price": 97.67,
       "ema_fast": 96.9,
@@ -22216,6 +22216,17 @@
       "open": 97.18,
       "low": 96.78,
       "high": 97.97,
+      "asof": "2026-12-24"
+    },
+    "CVNA": {
+      "price": 80.65,
+      "ema_fast": 76.68,
+      "ema_slow": 72.66,
+      "atr": 2.893,
+      "rsi": 63.3,
+      "open": 81.84,
+      "low": 80.59,
+      "high": 82.0,
       "asof": "2026-12-24"
     },
     "SNN": {
@@ -22317,17 +22328,6 @@
       "high": 54.66,
       "asof": "2026-12-24"
     },
-    "PRLB": {
-      "price": 77.16,
-      "ema_fast": 72.8,
-      "ema_slow": 73.52,
-      "atr": 2.916,
-      "rsi": 60.2,
-      "open": 77.48,
-      "low": 76.19,
-      "high": 78.51,
-      "asof": "2026-12-24"
-    },
     "CYPH": {
       "price": 13.59,
       "ema_fast": 13.28,
@@ -22337,6 +22337,17 @@
       "open": 12.28,
       "low": 12.26,
       "high": 14.41,
+      "asof": "2026-12-24"
+    },
+    "PRLB": {
+      "price": 77.16,
+      "ema_fast": 72.8,
+      "ema_slow": 73.52,
+      "atr": 2.916,
+      "rsi": 60.2,
+      "open": 77.48,
+      "low": 76.19,
+      "high": 78.51,
       "asof": "2026-12-24"
     },
     "CMCSA": {
@@ -22614,17 +22625,6 @@
       "high": 5.91,
       "asof": "2026-12-24"
     },
-    "VIV": {
-      "price": 12.79,
-      "ema_fast": 12.36,
-      "ema_slow": 12.2,
-      "atr": 0.29,
-      "rsi": 60.7,
-      "open": 12.71,
-      "low": 12.71,
-      "high": 12.82,
-      "asof": "2026-12-24"
-    },
     "TRS": {
       "price": 38.42,
       "ema_fast": 37.82,
@@ -22634,6 +22634,17 @@
       "open": 38.52,
       "low": 38.06,
       "high": 38.8,
+      "asof": "2026-12-24"
+    },
+    "VIV": {
+      "price": 12.79,
+      "ema_fast": 12.36,
+      "ema_slow": 12.2,
+      "atr": 0.29,
+      "rsi": 60.7,
+      "open": 12.71,
+      "low": 12.71,
+      "high": 12.82,
       "asof": "2026-12-24"
     },
     "RKT": {
@@ -22702,17 +22713,6 @@
       "high": 79.06,
       "asof": "2026-12-24"
     },
-    "EEFT": {
-      "price": 71.84,
-      "ema_fast": 69.07,
-      "ema_slow": 68.37,
-      "atr": 2.382,
-      "rsi": 59.8,
-      "open": 71.26,
-      "low": 69.88,
-      "high": 72.3,
-      "asof": "2026-12-24"
-    },
     "HSAI": {
       "price": 17.77,
       "ema_fast": 15.01,
@@ -22722,6 +22722,17 @@
       "open": 17.75,
       "low": 17.62,
       "high": 18.27,
+      "asof": "2026-12-24"
+    },
+    "EEFT": {
+      "price": 71.84,
+      "ema_fast": 69.07,
+      "ema_slow": 68.37,
+      "atr": 2.382,
+      "rsi": 59.8,
+      "open": 71.26,
+      "low": 69.88,
+      "high": 72.3,
       "asof": "2026-12-24"
     },
     "ASO": {
@@ -22735,17 +22746,6 @@
       "high": 57.76,
       "asof": "2026-12-24"
     },
-    "CPRT": {
-      "price": 34.14,
-      "ema_fast": 32.23,
-      "ema_slow": 31.27,
-      "atr": 0.988,
-      "rsi": 66.2,
-      "open": 33.93,
-      "low": 33.84,
-      "high": 34.16,
-      "asof": "2026-12-24"
-    },
     "AIQ": {
       "price": 59.82,
       "ema_fast": 57.49,
@@ -22755,6 +22755,17 @@
       "open": 59.6,
       "low": 59.59,
       "high": 60.06,
+      "asof": "2026-12-24"
+    },
+    "CPRT": {
+      "price": 34.14,
+      "ema_fast": 32.23,
+      "ema_slow": 31.27,
+      "atr": 0.988,
+      "rsi": 66.2,
+      "open": 33.93,
+      "low": 33.84,
+      "high": 34.16,
       "asof": "2026-12-24"
     },
     "REXR": {
@@ -23452,7 +23463,7 @@
     {
       "ticker": "TNK",
       "sector": "Energy",
-      "score": 89.1,
+      "score": 89.0,
       "change_21d": 7.69,
       "change_5d": 8.44,
       "bucket": "strong_buy",
@@ -23497,7 +23508,7 @@
     {
       "ticker": "DHT",
       "sector": "Energy",
-      "score": 86.8,
+      "score": 86.9,
       "change_21d": 11.96,
       "change_5d": 13.72,
       "bucket": "strong_buy",
@@ -23515,7 +23526,7 @@
     {
       "ticker": "NMM",
       "sector": "Marine",
-      "score": 86.5,
+      "score": 86.4,
       "change_21d": 11.48,
       "change_5d": 3.53,
       "bucket": "strong_buy",
@@ -23605,7 +23616,7 @@
     {
       "ticker": "TS",
       "sector": "Energy",
-      "score": 82.7,
+      "score": 82.6,
       "change_21d": 15.45,
       "change_5d": 6.79,
       "bucket": "strong_buy",
@@ -23801,6 +23812,15 @@
       "playbook": null
     },
     {
+      "ticker": "ATRC",
+      "sector": "Health Care",
+      "score": 80.2,
+      "change_21d": 6.14,
+      "change_5d": -2.73,
+      "bucket": "strong_buy",
+      "playbook": "continuation"
+    },
+    {
       "ticker": "SLDE",
       "sector": "Insurance",
       "score": 80.2,
@@ -23846,15 +23866,6 @@
       "playbook": "continuation"
     },
     {
-      "ticker": "ATRC",
-      "sector": "Health Care",
-      "score": 80.1,
-      "change_21d": 6.14,
-      "change_5d": -2.73,
-      "bucket": "strong_buy",
-      "playbook": "continuation"
-    },
-    {
       "ticker": "OSPN",
       "sector": "Technology",
       "score": 80.0,
@@ -23873,15 +23884,6 @@
       "playbook": null
     },
     {
-      "ticker": "BTSG",
-      "sector": "Health Care",
-      "score": 80.0,
-      "change_21d": 5.9,
-      "change_5d": 2.05,
-      "bucket": "strong_buy",
-      "playbook": "continuation"
-    },
-    {
       "ticker": "CDNA",
       "sector": "Biotechnology",
       "score": 79.9,
@@ -23898,6 +23900,15 @@
       "change_5d": -0.23,
       "bucket": "watch",
       "playbook": null
+    },
+    {
+      "ticker": "BTSG",
+      "sector": "Health Care",
+      "score": 79.9,
+      "change_21d": 5.9,
+      "change_5d": 2.05,
+      "bucket": "strong_buy",
+      "playbook": "continuation"
     },
     {
       "ticker": "RELY",
@@ -23990,15 +24001,6 @@
       "playbook": null
     },
     {
-      "ticker": "IDT",
-      "sector": "Telecommunication",
-      "score": 78.2,
-      "change_21d": 6.78,
-      "change_5d": -0.18,
-      "bucket": "strong_buy",
-      "playbook": "continuation"
-    },
-    {
       "ticker": "RDWR",
       "sector": "Technology",
       "score": 78.1,
@@ -24006,6 +24008,15 @@
       "change_5d": 7.79,
       "bucket": "watch",
       "playbook": null
+    },
+    {
+      "ticker": "IDT",
+      "sector": "Telecommunication",
+      "score": 78.1,
+      "change_21d": 6.78,
+      "change_5d": -0.18,
+      "bucket": "strong_buy",
+      "playbook": "continuation"
     },
     {
       "ticker": "RLAY",
@@ -24019,7 +24030,7 @@
     {
       "ticker": "KMX",
       "sector": "Retail",
-      "score": 78.0,
+      "score": 77.9,
       "change_21d": 15.14,
       "change_5d": 7.66,
       "bucket": "strong_buy",
@@ -24091,7 +24102,7 @@
     {
       "ticker": "FTRE",
       "sector": "Life Sciences Tools & Services",
-      "score": 76.5,
+      "score": 76.4,
       "change_21d": 15.06,
       "change_5d": 4.59,
       "bucket": "strong_buy",
@@ -24118,7 +24129,7 @@
     {
       "ticker": "TRUP",
       "sector": "Insurance",
-      "score": 76.2,
+      "score": 76.1,
       "change_21d": 11.71,
       "change_5d": 5.13,
       "bucket": "watch",
@@ -24152,20 +24163,20 @@
       "playbook": null
     },
     {
-      "ticker": "PRGO",
-      "sector": "Pharmaceuticals",
-      "score": 75.9,
-      "change_21d": 6.07,
-      "change_5d": 7.98,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "TBBB",
       "sector": "Retail",
       "score": 75.9,
       "change_21d": -2.01,
       "change_5d": -1.14,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "PRGO",
+      "sector": "Pharmaceuticals",
+      "score": 75.8,
+      "change_21d": 6.07,
+      "change_5d": 7.98,
       "bucket": "watch",
       "playbook": null
     },
@@ -24190,7 +24201,7 @@
     {
       "ticker": "SIRI",
       "sector": "Media",
-      "score": 75.3,
+      "score": 75.2,
       "change_21d": 4.7,
       "change_5d": 7.73,
       "bucket": "watch",
@@ -24226,10 +24237,10 @@
     {
       "ticker": "BILL",
       "sector": "Technology",
-      "score": 75.0,
+      "score": 74.9,
       "change_21d": 0.42,
       "change_5d": -0.21,
-      "bucket": "strong_buy",
+      "bucket": "watch",
       "playbook": "continuation"
     },
     {
@@ -24260,9 +24271,18 @@
       "playbook": null
     },
     {
+      "ticker": "GEO",
+      "sector": "Commercial Services & Supplies",
+      "score": 74.4,
+      "change_21d": 10.88,
+      "change_5d": -4.66,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "EXLS",
       "sector": "Professional Services",
-      "score": 74.4,
+      "score": 74.3,
       "change_21d": 3.67,
       "change_5d": 5.62,
       "bucket": "watch",
@@ -24271,7 +24291,7 @@
     {
       "ticker": "HELE",
       "sector": "Consumer products",
-      "score": 74.3,
+      "score": 74.2,
       "change_21d": -3.97,
       "change_5d": -1.94,
       "bucket": "watch",
@@ -24280,34 +24300,34 @@
     {
       "ticker": "VRNS",
       "sector": "Technology",
-      "score": 74.3,
+      "score": 74.2,
       "change_21d": 1.0,
       "change_5d": -0.1,
       "bucket": "watch",
       "playbook": "continuation"
     },
     {
-      "ticker": "GTLB",
-      "sector": "Technology",
-      "score": 74.1,
-      "change_21d": 17.9,
-      "change_5d": 6.92,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "EFOR",
       "sector": "Technology",
-      "score": 74.1,
+      "score": 74.2,
       "change_21d": 11.13,
       "change_5d": 0.71,
       "bucket": "watch",
       "playbook": "continuation"
     },
     {
+      "ticker": "GTLB",
+      "sector": "Technology",
+      "score": 74.0,
+      "change_21d": 17.9,
+      "change_5d": 6.92,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "SEI",
       "sector": "Energy",
-      "score": 74.0,
+      "score": 73.9,
       "change_21d": 25.69,
       "change_5d": 3.48,
       "bucket": "watch",
@@ -24316,7 +24336,7 @@
     {
       "ticker": "IBN",
       "sector": "Banking",
-      "score": 73.9,
+      "score": 73.8,
       "change_21d": 3.34,
       "change_5d": 0.03,
       "bucket": "watch",
@@ -24359,15 +24379,6 @@
       "playbook": null
     },
     {
-      "ticker": "EXPO",
-      "sector": "Professional Services",
-      "score": 73.2,
-      "change_21d": 3.65,
-      "change_5d": 1.46,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "SAIL",
       "sector": "Technology",
       "score": 73.1,
@@ -24377,9 +24388,18 @@
       "playbook": null
     },
     {
+      "ticker": "EXPO",
+      "sector": "Professional Services",
+      "score": 73.1,
+      "change_21d": 3.65,
+      "change_5d": 1.46,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "UNFI",
       "sector": "Retail",
-      "score": 72.8,
+      "score": 72.7,
       "change_21d": 8.71,
       "change_5d": 1.96,
       "bucket": "watch",
@@ -24388,7 +24408,7 @@
     {
       "ticker": "ZIM",
       "sector": "Marine",
-      "score": 72.7,
+      "score": 72.6,
       "change_21d": 9.31,
       "change_5d": 2.08,
       "bucket": "watch",
@@ -24397,7 +24417,7 @@
     {
       "ticker": "OKE",
       "sector": "Energy",
-      "score": 72.5,
+      "score": 72.4,
       "change_21d": 11.92,
       "change_5d": 7.17,
       "bucket": "watch",
@@ -24406,9 +24426,18 @@
     {
       "ticker": "PD",
       "sector": "Technology",
-      "score": 72.4,
+      "score": 72.3,
       "change_21d": 9.84,
       "change_5d": 4.56,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "QMCO",
+      "sector": "Technology",
+      "score": 72.0,
+      "change_21d": 68.5,
+      "change_5d": 11.49,
       "bucket": "watch",
       "playbook": null
     },
@@ -24418,15 +24447,6 @@
       "score": 72.0,
       "change_21d": -4.12,
       "change_5d": 2.99,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "QMCO",
-      "sector": "Technology",
-      "score": 71.9,
-      "change_21d": 68.5,
-      "change_5d": 11.49,
       "bucket": "watch",
       "playbook": null
     },
@@ -24442,18 +24462,9 @@
     {
       "ticker": "PACS",
       "sector": "Health Care",
-      "score": 71.7,
+      "score": 71.6,
       "change_21d": 14.03,
       "change_5d": 5.82,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "SNY",
-      "sector": "Pharmaceuticals",
-      "score": 71.6,
-      "change_21d": 4.41,
-      "change_5d": 4.78,
       "bucket": "watch",
       "playbook": null
     },
@@ -24485,13 +24496,13 @@
       "playbook": null
     },
     {
-      "ticker": "YOU",
-      "sector": "Technology",
+      "ticker": "SNY",
+      "sector": "Pharmaceuticals",
       "score": 71.5,
-      "change_21d": 6.48,
-      "change_5d": 4.46,
+      "change_21d": 4.41,
+      "change_5d": 4.78,
       "bucket": "watch",
-      "playbook": "continuation"
+      "playbook": null
     },
     {
       "ticker": "ALMR",
@@ -24503,9 +24514,18 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "YOU",
+      "sector": "Technology",
+      "score": 71.4,
+      "change_21d": 6.48,
+      "change_5d": 4.46,
+      "bucket": "watch",
+      "playbook": "continuation"
+    },
+    {
       "ticker": "BJRI",
       "sector": "Hotels, Restaurants & Leisure",
-      "score": 71.4,
+      "score": 71.3,
       "change_21d": 10.32,
       "change_5d": 6.34,
       "bucket": "watch",
@@ -24514,7 +24534,7 @@
     {
       "ticker": "GEN",
       "sector": "Technology",
-      "score": 71.3,
+      "score": 71.2,
       "change_21d": 9.58,
       "change_5d": 6.39,
       "bucket": "watch",
@@ -24523,7 +24543,7 @@
     {
       "ticker": "LCLN",
       "sector": "Financial Services",
-      "score": 71.2,
+      "score": 71.1,
       "change_21d": 0.0,
       "change_5d": 5.44,
       "bucket": "watch",
@@ -24557,15 +24577,6 @@
       "playbook": "continuation"
     },
     {
-      "ticker": "ARXS",
-      "sector": "Aerospace & Defense",
-      "score": 70.8,
-      "change_21d": 15.59,
-      "change_5d": 3.94,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "WBI",
       "sector": "Energy",
       "score": 70.7,
@@ -24573,6 +24584,15 @@
       "change_5d": 10.77,
       "bucket": "watch",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "ARXS",
+      "sector": "Aerospace & Defense",
+      "score": 70.7,
+      "change_21d": 15.59,
+      "change_5d": 3.94,
+      "bucket": "watch",
+      "playbook": null
     },
     {
       "ticker": "BAX",
@@ -24595,7 +24615,7 @@
     {
       "ticker": "VTRS",
       "sector": "Pharmaceuticals",
-      "score": 70.3,
+      "score": 70.2,
       "change_21d": -1.36,
       "change_5d": -0.1,
       "bucket": "watch",
@@ -24604,7 +24624,7 @@
     {
       "ticker": "WCLD",
       "sector": "\u2014",
-      "score": 70.3,
+      "score": 70.2,
       "change_21d": 6.12,
       "change_5d": 3.92,
       "bucket": "watch",
@@ -24622,20 +24642,11 @@
     {
       "ticker": "ALRM",
       "sector": "Technology",
-      "score": 69.9,
+      "score": 69.8,
       "change_21d": -3.5,
       "change_5d": 0.58,
       "bucket": "watch",
       "playbook": null
-    },
-    {
-      "ticker": "CP",
-      "sector": "Road & Rail",
-      "score": 69.8,
-      "change_21d": 0.42,
-      "change_5d": 5.94,
-      "bucket": "watch",
-      "playbook": "continuation"
     },
     {
       "ticker": "PRG",
@@ -24656,6 +24667,15 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "CP",
+      "sector": "Road & Rail",
+      "score": 69.7,
+      "change_21d": 0.42,
+      "change_5d": 5.94,
+      "bucket": "watch",
+      "playbook": "continuation"
+    },
+    {
       "ticker": "SONO",
       "sector": "Consumer products",
       "score": 69.6,
@@ -24667,7 +24687,7 @@
     {
       "ticker": "LTC",
       "sector": "Real Estate",
-      "score": 69.4,
+      "score": 69.3,
       "change_21d": 3.34,
       "change_5d": 5.13,
       "bucket": "watch",
@@ -24676,18 +24696,9 @@
     {
       "ticker": "IOT",
       "sector": "Technology",
-      "score": 69.4,
+      "score": 69.3,
       "change_21d": 9.44,
       "change_5d": 0.77,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "ENOV",
-      "sector": "Health Care",
-      "score": 69.3,
-      "change_21d": 2.55,
-      "change_5d": 5.07,
       "bucket": "watch",
       "playbook": null
     },
@@ -24708,6 +24719,15 @@
       "change_5d": 7.14,
       "bucket": "watch",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "ENOV",
+      "sector": "Health Care",
+      "score": 69.2,
+      "change_21d": 2.55,
+      "change_5d": 5.07,
+      "bucket": "watch",
+      "playbook": null
     },
     {
       "ticker": "SG",
@@ -24737,20 +24757,20 @@
       "playbook": null
     },
     {
-      "ticker": "RPRX",
-      "sector": "Pharmaceuticals",
-      "score": 68.6,
-      "change_21d": -5.53,
-      "change_5d": 0.9,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "FOX",
       "sector": "Media",
       "score": 68.5,
       "change_21d": 13.15,
       "change_5d": 8.56,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "RPRX",
+      "sector": "Pharmaceuticals",
+      "score": 68.5,
+      "change_21d": -5.53,
+      "change_5d": 0.9,
       "bucket": "watch",
       "playbook": null
     },
@@ -24766,7 +24786,7 @@
     {
       "ticker": "HNI",
       "sector": "Commercial Services & Supplies",
-      "score": 68.4,
+      "score": 68.3,
       "change_21d": 2.04,
       "change_5d": 5.15,
       "bucket": "watch",
@@ -24775,7 +24795,7 @@
     {
       "ticker": "JOYY",
       "sector": "Media",
-      "score": 68.3,
+      "score": 68.2,
       "change_21d": 11.13,
       "change_5d": 7.85,
       "bucket": "watch",
@@ -24784,7 +24804,7 @@
     {
       "ticker": "SMA",
       "sector": "Real Estate",
-      "score": 68.2,
+      "score": 68.1,
       "change_21d": 0.61,
       "change_5d": 0.94,
       "bucket": "watch",
@@ -24793,7 +24813,7 @@
     {
       "ticker": "OSW",
       "sector": "Diversified Consumer Services",
-      "score": 68.2,
+      "score": 68.1,
       "change_21d": -3.47,
       "change_5d": -1.17,
       "bucket": "watch",
@@ -24802,18 +24822,9 @@
     {
       "ticker": "TGLS",
       "sector": "Building",
-      "score": 68.0,
+      "score": 67.9,
       "change_21d": 1.17,
       "change_5d": 2.24,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "GRDN",
-      "sector": "Health Care",
-      "score": 67.9,
-      "change_21d": 0.57,
-      "change_5d": -1.66,
       "bucket": "watch",
       "playbook": null
     },
@@ -24823,6 +24834,15 @@
       "score": 67.8,
       "change_21d": 2.23,
       "change_5d": 6.24,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "GRDN",
+      "sector": "Health Care",
+      "score": 67.8,
+      "change_21d": 0.57,
+      "change_5d": -1.66,
       "bucket": "watch",
       "playbook": null
     },
@@ -24854,15 +24874,6 @@
       "playbook": null
     },
     {
-      "ticker": "ARMK",
-      "sector": "Hotels, Restaurants & Leisure",
-      "score": 67.5,
-      "change_21d": 7.2,
-      "change_5d": 3.36,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "XEL",
       "sector": "Utilities",
       "score": 67.5,
@@ -24872,9 +24883,18 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "ARMK",
+      "sector": "Hotels, Restaurants & Leisure",
+      "score": 67.4,
+      "change_21d": 7.2,
+      "change_5d": 3.36,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "ADT",
       "sector": "Diversified Consumer Services",
-      "score": 67.4,
+      "score": 67.3,
       "change_21d": 0.91,
       "change_5d": 0.4,
       "bucket": "watch",
@@ -24899,15 +24919,6 @@
       "playbook": "continuation"
     },
     {
-      "ticker": "EFXT",
-      "sector": "Energy",
-      "score": 66.4,
-      "change_21d": 29.26,
-      "change_5d": 4.51,
-      "bucket": "watch",
-      "playbook": "continuation"
-    },
-    {
       "ticker": "DOCU",
       "sector": "Technology",
       "score": 66.3,
@@ -24915,6 +24926,15 @@
       "change_5d": 3.22,
       "bucket": "watch",
       "playbook": null
+    },
+    {
+      "ticker": "EFXT",
+      "sector": "Energy",
+      "score": 66.3,
+      "change_21d": 29.26,
+      "change_5d": 4.51,
+      "bucket": "watch",
+      "playbook": "continuation"
     },
     {
       "ticker": "EXEL",
@@ -24935,15 +24955,6 @@
       "playbook": null
     },
     {
-      "ticker": "AHR",
-      "sector": "Real Estate",
-      "score": 65.3,
-      "change_21d": 10.98,
-      "change_5d": 4.61,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "NTCT",
       "sector": "Communications",
       "score": 65.3,
@@ -24951,6 +24962,15 @@
       "change_5d": 1.19,
       "bucket": "watch",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "AHR",
+      "sector": "Real Estate",
+      "score": 65.2,
+      "change_21d": 10.98,
+      "change_5d": 4.61,
+      "bucket": "watch",
+      "playbook": null
     },
     {
       "ticker": "DHC",
@@ -24971,15 +24991,6 @@
       "playbook": "continuation"
     },
     {
-      "ticker": "SMMT",
-      "sector": "Biotechnology",
-      "score": 64.8,
-      "change_21d": 115.33,
-      "change_5d": -3.54,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "SOLV",
       "sector": "Health Care",
       "score": 64.8,
@@ -24989,9 +25000,18 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "SMMT",
+      "sector": "Biotechnology",
+      "score": 64.7,
+      "change_21d": 115.33,
+      "change_5d": -3.54,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "OMC",
       "sector": "Media",
-      "score": 64.7,
+      "score": 64.6,
       "change_21d": 2.26,
       "change_5d": 6.48,
       "bucket": "watch",
@@ -25009,7 +25029,7 @@
     {
       "ticker": "VERX",
       "sector": "Technology",
-      "score": 64.3,
+      "score": 64.2,
       "change_21d": -5.99,
       "change_5d": 0.26,
       "bucket": "watch",
@@ -25018,27 +25038,9 @@
     {
       "ticker": "JAN",
       "sector": "Real Estate",
-      "score": 64.3,
+      "score": 64.2,
       "change_21d": 10.72,
       "change_5d": 1.58,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "CUBE",
-      "sector": "Real Estate",
-      "score": 64.2,
-      "change_21d": -1.31,
-      "change_5d": 2.52,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "APG",
-      "sector": "Construction",
-      "score": 64.1,
-      "change_21d": 4.11,
-      "change_5d": 4.27,
       "bucket": "watch",
       "playbook": null
     },
@@ -25052,20 +25054,29 @@
       "playbook": null
     },
     {
+      "ticker": "CUBE",
+      "sector": "Real Estate",
+      "score": 64.1,
+      "change_21d": -1.31,
+      "change_5d": 2.52,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "APG",
+      "sector": "Construction",
+      "score": 64.0,
+      "change_21d": 4.11,
+      "change_5d": 4.27,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "SKWD",
       "sector": "Insurance",
       "score": 64.0,
       "change_21d": -1.25,
       "change_5d": 3.89,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "DXC",
-      "sector": "Technology",
-      "score": 63.9,
-      "change_21d": 0.35,
-      "change_5d": -0.55,
       "bucket": "watch",
       "playbook": null
     },
@@ -25079,6 +25090,15 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "DXC",
+      "sector": "Technology",
+      "score": 63.8,
+      "change_21d": 0.35,
+      "change_5d": -0.55,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "BATRK",
       "sector": "Media",
       "score": 63.8,
@@ -25090,7 +25110,7 @@
     {
       "ticker": "LION",
       "sector": "Media",
-      "score": 63.8,
+      "score": 63.7,
       "change_21d": -1.4,
       "change_5d": 6.38,
       "bucket": "watch",
@@ -25099,7 +25119,7 @@
     {
       "ticker": "FLOC",
       "sector": "Energy",
-      "score": 63.7,
+      "score": 63.6,
       "change_21d": 15.98,
       "change_5d": 7.32,
       "bucket": "watch",
@@ -25108,20 +25128,11 @@
     {
       "ticker": "WMB",
       "sector": "Energy",
-      "score": 63.7,
+      "score": 63.6,
       "change_21d": 13.35,
       "change_5d": 6.31,
       "bucket": "watch",
       "playbook": "continuation"
-    },
-    {
-      "ticker": "MEOH",
-      "sector": "Chemicals",
-      "score": 63.6,
-      "change_21d": -0.28,
-      "change_5d": 5.82,
-      "bucket": "watch",
-      "playbook": null
     },
     {
       "ticker": "GPN",
@@ -25131,6 +25142,15 @@
       "change_5d": 5.43,
       "bucket": "watch",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "MEOH",
+      "sector": "Chemicals",
+      "score": 63.5,
+      "change_21d": -0.28,
+      "change_5d": 5.82,
+      "bucket": "watch",
+      "playbook": null
     },
     {
       "ticker": "TREX",
@@ -25162,7 +25182,7 @@
     {
       "ticker": "SUNB",
       "sector": "Trading Companies & Distributors",
-      "score": 63.3,
+      "score": 63.2,
       "change_21d": 10.94,
       "change_5d": 2.92,
       "bucket": "watch",
@@ -25171,7 +25191,7 @@
     {
       "ticker": "HPE",
       "sector": "Technology",
-      "score": 63.1,
+      "score": 63.0,
       "change_21d": 26.7,
       "change_5d": 8.0,
       "bucket": "watch",
@@ -25180,18 +25200,9 @@
     {
       "ticker": "YUMC",
       "sector": "Hotels, Restaurants & Leisure",
-      "score": 63.0,
+      "score": 62.9,
       "change_21d": 2.24,
       "change_5d": 2.66,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "VSNT",
-      "sector": "Media",
-      "score": 62.9,
-      "change_21d": 21.91,
-      "change_5d": 17.45,
       "bucket": "watch",
       "playbook": null
     },
@@ -25205,9 +25216,18 @@
       "playbook": null
     },
     {
-      "ticker": "EVER",
+      "ticker": "VSNT",
       "sector": "Media",
       "score": 62.8,
+      "change_21d": 21.91,
+      "change_5d": 17.45,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "EVER",
+      "sector": "Media",
+      "score": 62.7,
       "change_21d": 2.22,
       "change_5d": 0.64,
       "bucket": "watch",
@@ -25216,7 +25236,7 @@
     {
       "ticker": "TSN",
       "sector": "Food Products",
-      "score": 62.7,
+      "score": 62.6,
       "change_21d": 0.41,
       "change_5d": 2.18,
       "bucket": "watch",
@@ -25225,18 +25245,9 @@
     {
       "ticker": "ABM",
       "sector": "Commercial Services & Supplies",
-      "score": 62.5,
+      "score": 62.4,
       "change_21d": -2.57,
       "change_5d": 0.74,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "SOLS",
-      "sector": "Chemicals",
-      "score": 62.3,
-      "change_21d": 14.67,
-      "change_5d": -2.38,
       "bucket": "watch",
       "playbook": null
     },
@@ -25246,6 +25257,15 @@
       "score": 62.3,
       "change_21d": 23.69,
       "change_5d": 6.79,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
+      "ticker": "SOLS",
+      "sector": "Chemicals",
+      "score": 62.2,
+      "change_21d": 14.67,
+      "change_5d": -2.38,
       "bucket": "watch",
       "playbook": null
     },
@@ -25306,7 +25326,7 @@
     {
       "ticker": "CHA",
       "sector": "Hotels, Restaurants & Leisure",
-      "score": 61.5,
+      "score": 61.4,
       "change_21d": 28.3,
       "change_5d": 0.94,
       "bucket": "watch",
@@ -25333,7 +25353,7 @@
     {
       "ticker": "DFIN",
       "sector": "Financial Services",
-      "score": 60.9,
+      "score": 60.8,
       "change_21d": -10.12,
       "change_5d": -0.85,
       "bucket": "watch",
@@ -25342,18 +25362,9 @@
     {
       "ticker": "CUZ",
       "sector": "Real Estate",
-      "score": 60.9,
+      "score": 60.8,
       "change_21d": 0.91,
       "change_5d": 2.59,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "OGE",
-      "sector": "Utilities",
-      "score": 60.8,
-      "change_21d": -0.8,
-      "change_5d": 2.38,
       "bucket": "watch",
       "playbook": null
     },
@@ -25365,6 +25376,15 @@
       "change_5d": 4.97,
       "bucket": "watch",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "OGE",
+      "sector": "Utilities",
+      "score": 60.7,
+      "change_21d": -0.8,
+      "change_5d": 2.38,
+      "bucket": "watch",
+      "playbook": null
     },
     {
       "ticker": "CALX",
@@ -25385,15 +25405,6 @@
       "playbook": null
     },
     {
-      "ticker": "APLE",
-      "sector": "Real Estate",
-      "score": 60.6,
-      "change_21d": -4.92,
-      "change_5d": -1.43,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
       "ticker": "VOD",
       "sector": "Telecommunication",
       "score": 60.5,
@@ -25401,6 +25412,15 @@
       "change_5d": 4.07,
       "bucket": "watch",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "APLE",
+      "sector": "Real Estate",
+      "score": 60.5,
+      "change_21d": -4.92,
+      "change_5d": -1.43,
+      "bucket": "watch",
+      "playbook": null
     },
     {
       "ticker": "OPCH",
@@ -25423,7 +25443,7 @@
     {
       "ticker": "PRCT",
       "sector": "Health Care",
-      "score": 60.3,
+      "score": 60.2,
       "change_21d": 22.97,
       "change_5d": 7.94,
       "bucket": "watch",
@@ -25432,18 +25452,9 @@
     {
       "ticker": "ARQT",
       "sector": "Biotechnology",
-      "score": 60.3,
+      "score": 60.2,
       "change_21d": 15.98,
       "change_5d": 1.72,
-      "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "GXO",
-      "sector": "Logistics & Transportation",
-      "score": 60.2,
-      "change_21d": 7.89,
-      "change_5d": 6.09,
       "bucket": "watch",
       "playbook": null
     },
@@ -25457,21 +25468,21 @@
       "playbook": null
     },
     {
+      "ticker": "GXO",
+      "sector": "Logistics & Transportation",
+      "score": 60.1,
+      "change_21d": 7.89,
+      "change_5d": 6.09,
+      "bucket": "watch",
+      "playbook": null
+    },
+    {
       "ticker": "PHG",
       "sector": "Health Care",
       "score": 60.0,
       "change_21d": -1.28,
       "change_5d": 3.55,
       "bucket": "watch",
-      "playbook": null
-    },
-    {
-      "ticker": "G",
-      "sector": "Professional Services",
-      "score": 59.7,
-      "change_21d": 1.0,
-      "change_5d": 5.12,
-      "bucket": "none",
       "playbook": null
     },
     {
@@ -25484,20 +25495,20 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "G",
+      "sector": "Professional Services",
+      "score": 59.6,
+      "change_21d": 1.0,
+      "change_5d": 5.12,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
       "ticker": "ARLO",
       "sector": "Electrical Equipment",
       "score": 59.4,
       "change_21d": 15.45,
       "change_5d": 0.28,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
-      "ticker": "HMC",
-      "sector": "Automobiles",
-      "score": 59.2,
-      "change_21d": 6.96,
-      "change_5d": 7.09,
       "bucket": "none",
       "playbook": null
     },
@@ -25538,9 +25549,18 @@
       "playbook": "continuation"
     },
     {
+      "ticker": "HMC",
+      "sector": "Automobiles",
+      "score": 59.1,
+      "change_21d": 6.96,
+      "change_5d": 7.09,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
       "ticker": "TOST",
       "sector": "Financial Services",
-      "score": 59.0,
+      "score": 58.9,
       "change_21d": 2.02,
       "change_5d": 6.38,
       "bucket": "none",
@@ -25583,15 +25603,6 @@
       "playbook": null
     },
     {
-      "ticker": "HG",
-      "sector": "Insurance",
-      "score": 58.1,
-      "change_21d": -7.45,
-      "change_5d": 4.73,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "HRMY",
       "sector": "Pharmaceuticals",
       "score": 58.0,
@@ -25610,11 +25621,11 @@
       "playbook": null
     },
     {
-      "ticker": "TX",
-      "sector": "Metals & Mining",
-      "score": 57.8,
-      "change_21d": 12.74,
-      "change_5d": 7.06,
+      "ticker": "HG",
+      "sector": "Insurance",
+      "score": 58.0,
+      "change_21d": -7.45,
+      "change_5d": 4.73,
       "bucket": "none",
       "playbook": null
     },
@@ -25624,6 +25635,15 @@
       "score": 57.7,
       "change_21d": -3.5,
       "change_5d": 3.78,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "TX",
+      "sector": "Metals & Mining",
+      "score": 57.7,
+      "change_21d": 12.74,
+      "change_5d": 7.06,
       "bucket": "none",
       "playbook": null
     },
@@ -25673,15 +25693,6 @@
       "playbook": null
     },
     {
-      "ticker": "EPD",
-      "sector": "Energy",
-      "score": 57.0,
-      "change_21d": 6.03,
-      "change_5d": 5.33,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "SARO",
       "sector": "Aerospace & Defense",
       "score": 56.9,
@@ -25689,6 +25700,15 @@
       "change_5d": 1.79,
       "bucket": "none",
       "playbook": "continuation"
+    },
+    {
+      "ticker": "EPD",
+      "sector": "Energy",
+      "score": 56.9,
+      "change_21d": 6.03,
+      "change_5d": 5.33,
+      "bucket": "none",
+      "playbook": null
     },
     {
       "ticker": "RDY",
@@ -25718,15 +25738,6 @@
       "playbook": null
     },
     {
-      "ticker": "ALC",
-      "sector": "Health Care",
-      "score": 56.5,
-      "change_21d": 2.87,
-      "change_5d": 4.77,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "RCI",
       "sector": "Telecommunication",
       "score": 56.5,
@@ -25736,11 +25747,11 @@
       "playbook": null
     },
     {
-      "ticker": "CAE",
-      "sector": "Aerospace & Defense",
+      "ticker": "ALC",
+      "sector": "Health Care",
       "score": 56.4,
-      "change_21d": 8.1,
-      "change_5d": 3.69,
+      "change_21d": 2.87,
+      "change_5d": 4.77,
       "bucket": "none",
       "playbook": null
     },
@@ -25759,6 +25770,15 @@
       "score": 56.4,
       "change_21d": -2.56,
       "change_5d": 2.33,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "CAE",
+      "sector": "Aerospace & Defense",
+      "score": 56.3,
+      "change_21d": 8.1,
+      "change_5d": 3.69,
       "bucket": "none",
       "playbook": null
     },
@@ -25792,7 +25812,7 @@
     {
       "ticker": "EWTX",
       "sector": "Pharmaceuticals",
-      "score": 56.1,
+      "score": 56.0,
       "change_21d": -6.87,
       "change_5d": -4.71,
       "bucket": "none",
@@ -25810,7 +25830,7 @@
     {
       "ticker": "XENE",
       "sector": "Biotechnology",
-      "score": 55.7,
+      "score": 55.6,
       "change_21d": 30.54,
       "change_5d": -5.86,
       "bucket": "none",
@@ -25846,18 +25866,9 @@
     {
       "ticker": "HR",
       "sector": "Real Estate",
-      "score": 54.9,
+      "score": 54.8,
       "change_21d": 4.12,
       "change_5d": 3.86,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
-      "ticker": "PSO",
-      "sector": "Diversified Consumer Services",
-      "score": 54.8,
-      "change_21d": 0.06,
-      "change_5d": 2.94,
       "bucket": "none",
       "playbook": null
     },
@@ -25876,6 +25887,15 @@
       "score": 54.8,
       "change_21d": 0.41,
       "change_5d": 2.82,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "PSO",
+      "sector": "Diversified Consumer Services",
+      "score": 54.7,
+      "change_21d": 0.06,
+      "change_5d": 2.94,
       "bucket": "none",
       "playbook": null
     },
@@ -25909,7 +25929,7 @@
     {
       "ticker": "BRBR",
       "sector": "Consumer products",
-      "score": 54.2,
+      "score": 54.1,
       "change_21d": 17.27,
       "change_5d": 1.43,
       "bucket": "none",
@@ -25918,7 +25938,7 @@
     {
       "ticker": "SDRL",
       "sector": "Energy",
-      "score": 54.1,
+      "score": 54.0,
       "change_21d": 12.62,
       "change_5d": 6.67,
       "bucket": "none",
@@ -25927,7 +25947,7 @@
     {
       "ticker": "ENLT",
       "sector": "Utilities",
-      "score": 53.8,
+      "score": 53.7,
       "change_21d": 32.6,
       "change_5d": -4.39,
       "bucket": "none",
@@ -25945,7 +25965,7 @@
     {
       "ticker": "CRVL",
       "sector": "Health Care",
-      "score": 53.5,
+      "score": 53.4,
       "change_21d": -5.11,
       "change_5d": -0.06,
       "bucket": "none",
@@ -26062,7 +26082,7 @@
     {
       "ticker": "TIC",
       "sector": "Professional Services",
-      "score": 52.1,
+      "score": 52.0,
       "change_21d": 14.8,
       "change_5d": 2.05,
       "bucket": "none",
@@ -26168,15 +26188,6 @@
       "playbook": null
     },
     {
-      "ticker": "CMPS",
-      "sector": "Biotechnology",
-      "score": 50.9,
-      "change_21d": 28.32,
-      "change_5d": 2.68,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "UDR",
       "sector": "Real Estate",
       "score": 50.9,
@@ -26191,6 +26202,15 @@
       "score": 50.9,
       "change_21d": 1.32,
       "change_5d": 3.65,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "CMPS",
+      "sector": "Biotechnology",
+      "score": 50.8,
+      "change_21d": 28.32,
+      "change_5d": 2.68,
       "bucket": "none",
       "playbook": null
     },
@@ -26215,7 +26235,7 @@
     {
       "ticker": "BLCR",
       "sector": "\u2014",
-      "score": 49.9,
+      "score": 49.8,
       "change_21d": 5.8,
       "change_5d": 2.74,
       "bucket": "none",
@@ -26233,18 +26253,9 @@
     {
       "ticker": "CBC",
       "sector": "Banking",
-      "score": 49.3,
+      "score": 49.2,
       "change_21d": -8.16,
       "change_5d": 1.71,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
-      "ticker": "CVNA",
-      "sector": "Retail",
-      "score": 49.1,
-      "change_21d": 22.27,
-      "change_5d": 4.24,
       "bucket": "none",
       "playbook": null
     },
@@ -26254,6 +26265,15 @@
       "score": 49.1,
       "change_21d": -1.41,
       "change_5d": 3.54,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "CVNA",
+      "sector": "Retail",
+      "score": 49.0,
+      "change_21d": 22.27,
+      "change_5d": 4.24,
       "bucket": "none",
       "playbook": null
     },
@@ -26339,15 +26359,6 @@
       "playbook": null
     },
     {
-      "ticker": "PRLB",
-      "sector": "Machinery",
-      "score": 47.1,
-      "change_21d": 31.78,
-      "change_5d": 3.31,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "CYPH",
       "sector": "Biotechnology",
       "score": 47.0,
@@ -26357,9 +26368,18 @@
       "playbook": null
     },
     {
+      "ticker": "PRLB",
+      "sector": "Machinery",
+      "score": 47.0,
+      "change_21d": 31.78,
+      "change_5d": 3.31,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
       "ticker": "CMCSA",
       "sector": "Telecommunication",
-      "score": 46.8,
+      "score": 46.7,
       "change_21d": 7.8,
       "change_5d": 7.13,
       "bucket": "none",
@@ -26368,7 +26388,7 @@
     {
       "ticker": "HDB",
       "sector": "Banking",
-      "score": 46.7,
+      "score": 46.6,
       "change_21d": 2.18,
       "change_5d": -1.88,
       "bucket": "none",
@@ -26413,7 +26433,7 @@
     {
       "ticker": "CNP",
       "sector": "Utilities",
-      "score": 45.7,
+      "score": 45.6,
       "change_21d": 1.44,
       "change_5d": 3.71,
       "bucket": "none",
@@ -26458,7 +26478,7 @@
     {
       "ticker": "SNAP",
       "sector": "Media",
-      "score": 44.9,
+      "score": 44.8,
       "change_21d": 19.63,
       "change_5d": 4.84,
       "bucket": "none",
@@ -26503,7 +26523,7 @@
     {
       "ticker": "KSS",
       "sector": "Retail",
-      "score": 43.0,
+      "score": 42.9,
       "change_21d": -13.23,
       "change_5d": -2.09,
       "bucket": "none",
@@ -26557,7 +26577,7 @@
     {
       "ticker": "VFC",
       "sector": "Textiles, Apparel & Luxury Goods",
-      "score": 41.8,
+      "score": 41.7,
       "change_21d": -14.73,
       "change_5d": -1.0,
       "bucket": "none",
@@ -26582,20 +26602,20 @@
       "playbook": null
     },
     {
-      "ticker": "VIV",
-      "sector": "Telecommunication",
-      "score": 40.7,
-      "change_21d": 6.94,
-      "change_5d": 3.15,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "TRS",
       "sector": "Packaging",
       "score": 40.7,
       "change_21d": 4.15,
       "change_5d": 2.56,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "VIV",
+      "sector": "Telecommunication",
+      "score": 40.6,
+      "change_21d": 6.94,
+      "change_5d": 3.15,
       "bucket": "none",
       "playbook": null
     },
@@ -26654,15 +26674,6 @@
       "playbook": null
     },
     {
-      "ticker": "EEFT",
-      "sector": "Financial Services",
-      "score": 38.2,
-      "change_21d": 6.16,
-      "change_5d": 6.6,
-      "bucket": "none",
-      "playbook": null
-    },
-    {
       "ticker": "HSAI",
       "sector": "Auto Components",
       "score": 38.1,
@@ -26672,20 +26683,20 @@
       "playbook": "continuation"
     },
     {
-      "ticker": "ASO",
-      "sector": "Retail",
+      "ticker": "EEFT",
+      "sector": "Financial Services",
       "score": 38.1,
-      "change_21d": -21.22,
-      "change_5d": -4.83,
+      "change_21d": 6.16,
+      "change_5d": 6.6,
       "bucket": "none",
       "playbook": null
     },
     {
-      "ticker": "CPRT",
-      "sector": "Commercial Services & Supplies",
-      "score": 37.7,
-      "change_21d": 5.53,
-      "change_5d": 4.82,
+      "ticker": "ASO",
+      "sector": "Retail",
+      "score": 38.0,
+      "change_21d": -21.22,
+      "change_5d": -4.83,
       "bucket": "none",
       "playbook": null
     },
@@ -26695,6 +26706,15 @@
       "score": 37.7,
       "change_21d": 11.31,
       "change_5d": 2.87,
+      "bucket": "none",
+      "playbook": null
+    },
+    {
+      "ticker": "CPRT",
+      "sector": "Commercial Services & Supplies",
+      "score": 37.6,
+      "change_21d": 5.53,
+      "change_5d": 4.82,
       "bucket": "none",
       "playbook": null
     },
@@ -26746,7 +26766,7 @@
     {
       "ticker": "FTSM",
       "sector": "\u2014",
-      "score": 36.4,
+      "score": 36.3,
       "change_21d": -0.05,
       "change_5d": 0.08,
       "bucket": "none",
@@ -26872,7 +26892,7 @@
     {
       "ticker": "AAON",
       "sector": "Building",
-      "score": 31.0,
+      "score": 30.9,
       "change_21d": 16.32,
       "change_5d": -0.31,
       "bucket": "none",
@@ -27034,7 +27054,7 @@
     {
       "ticker": "PAM",
       "sector": "Utilities",
-      "score": 26.7,
+      "score": 26.6,
       "change_21d": 18.62,
       "change_5d": 5.07,
       "bucket": "none",
